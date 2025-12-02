@@ -1,0 +1,14 @@
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\bin\Debug\net10.0\ConsoleAppOrders.exe
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\bin\Debug\net10.0\ConsoleAppOrders.deps.json
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\bin\Debug\net10.0\ConsoleAppOrders.runtimeconfig.json
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\bin\Debug\net10.0\ConsoleAppOrders.dll
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\bin\Debug\net10.0\ConsoleAppOrders.pdb
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.AssemblyInfoInputs.cache
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.AssemblyInfo.cs
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.csproj.CoreCompileInputs.cache
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.dll
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\refint\ConsoleAppOrders.dll
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.pdb
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ConsoleAppOrders.genruntimeconfig.cache
+C:\Users\vital\source\repos\ConsoleAppOrders\ConsoleAppOrders\obj\Debug\net10.0\ref\ConsoleAppOrders.dll
